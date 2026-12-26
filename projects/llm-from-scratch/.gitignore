@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights (large binaries)
+weights/
+*.safetensors
+
+# OS
+.DS_Store
