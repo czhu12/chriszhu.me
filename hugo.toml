@@ -1,8 +1,12 @@
 baseURL = "https://chriszhu.me/"
 locale = "en-us"
 title = "Chris Zhu"
+theme = "PaperMod"
 copyright = "© Chris Zhu"
 titleCaseStyle = "none"
+
+[pagination]
+  pagerSize = 10
 
 [markup.goldmark.renderer]
   unsafe = true
@@ -23,35 +27,52 @@ titleCaseStyle = "none"
 
 [params]
   description = "Engineer. Cofounder & CTO at Primary.Health. Building Canine, an open source Heroku alternative."
-  github = "czhu12"
-  linkedin = "chris-zhu"
+  mainSections = ["posts"]
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowCodeCopyButtons = true
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+  ShowToc = true
+  TocOpen = false
+
+  [params.homeInfoParams]
+    Title = "Chris Zhu"
+    Content = "Engineer. Cofounder & CTO at Primary.Health. Building Canine, an open source Heroku alternative."
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/czhu12"
+
+  [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://www.linkedin.com/in/chris-zhu"
+
+  [[params.socialIcons]]
+    name = "rss"
+    url = "/index.xml"
 
 [[menu.main]]
-  name = "Home"
-  pageRef = "/"
-  weight = 1
-
-[[menu.main]]
-  name = "About"
-  pageRef = "/about"
-  weight = 2
-
-[[menu.main]]
-  name = "Archive"
+  name = "Posts"
   pageRef = "/posts"
-  weight = 3
+  weight = 1
 
 [[menu.main]]
   name = "Projects"
   pageRef = "/projects"
-  weight = 4
+  weight = 2
 
 [[menu.main]]
   name = "Bookshelf"
   pageRef = "/bookshelf"
-  weight = 5
+  weight = 3
 
 [[menu.main]]
   name = "Tags"
   pageRef = "/tags"
-  weight = 6
+  weight = 4
+
+[[menu.main]]
+  name = "About"
+  pageRef = "/about"
+  weight = 5

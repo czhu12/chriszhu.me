@@ -1,0 +1,22 @@
+{{- with .Params.series -}}
+{{- $series := . -}}
+{{- $pages := where (where site.RegularPages "Section" "posts") "Params.series" $series -}}
+{{- $pages = sort $pages "Params.series_order" "asc" -}}
+<details class="toc series-box" open>
+  <summary><span class="title">Series: {{ $series }}</span></summary>
+  <div class="inner">
+    <ol>
+      {{- range $pages }}
+      {{- $label := .Params.series_title | default .Title }}
+      <li>
+        {{- if eq .RelPermalink $.RelPermalink }}
+        <strong>{{ $label }}</strong>
+        {{- else }}
+        <a href="{{ .RelPermalink }}">{{ $label }}</a>
+        {{- end }}
+      </li>
+      {{- end }}
+    </ol>
+  </div>
+</details>
+{{- end -}}

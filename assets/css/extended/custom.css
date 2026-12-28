@@ -1,0 +1,89 @@
+/* Series navigation box */
+.series-box {
+  margin-top: 2rem;
+}
+
+.series-box ol {
+  margin: 0.25rem 0 0 1.25rem;
+  padding: 0;
+}
+
+/* Bookshelf */
+.bookshelf {
+  list-style: none;
+  padding: 0;
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+  gap: 2rem var(--gap);
+}
+
+.book p {
+  margin: 0;
+}
+
+.book-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  margin-bottom: 0.75rem;
+}
+
+.book-cover-blank {
+  display: grid;
+  place-items: center;
+  padding: 0.75rem;
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: var(--code-bg);
+}
+
+.book-title {
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.book-author {
+  font-size: 0.85rem;
+  color: var(--secondary);
+}
+
+.book-note {
+  font-size: 0.85rem;
+  color: var(--secondary);
+  line-height: 1.5;
+  margin-top: 0.25rem !important;
+}
+
+/* Projects */
+.project {
+  margin-bottom: 2.5rem;
+}
+
+.project h2 {
+  margin-bottom: 0.25rem;
+}
+
+.project-meta {
+  font-size: 0.9rem;
+  color: var(--secondary);
+  margin-top: 0;
+}
+
+.video {
+  margin-block: 1.5rem;
+}
+
+.video iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 0;
+  border-radius: var(--radius);
+}
